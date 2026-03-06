@@ -1,0 +1,11 @@
+[
+    {
+        "username": "ivans",
+        "salt": "bbab3b9cc5ab6a4eee36baeff56428ed",
+        "password_hash": "a0aa29b2a974c41def8aa704e1373155201425b19f23146c2e6ba3fd33ca6d24",
+        "created_at": "2026-02-27T12:21:24.948767",
+        "last_login": "2026-02-27T12:22:03.898457",
+        "failed_attempts": 0,
+        "lock_until": 0
+    }
+]
